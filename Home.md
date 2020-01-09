@@ -7,3 +7,6 @@
 * Add optional bass note accompaniment in octave 2
 * Config/CLI option for midi program value
 * Config/CLI option for working directory to save MIDI files to
+
+## Bugs
+* Interactive mode has problems if you try to both transpose and raise or lower by an octave to the same chord
