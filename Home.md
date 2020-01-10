@@ -1,6 +1,7 @@
 # Welcome to the mellowchord wiki!
 
 ## Ideas
+* Complete the map!
 * Command line option for specifying end chord
 * Somehow specify or edit rhythm of chord sequence?
 * Add optional bass note accompaniment in octave 2
