@@ -6,7 +6,6 @@
 * Somehow specify or edit rhythm of chord sequence?
 * Add optional bass note accompaniment in octave 2
 * Add teleporting
-* Minor keys
 
 ## Bugs
 * Interactive mode has problems if you try to both transpose and raise or lower by an octave to the same chord.  I reproduced this once but have since had trouble reproducing.
